@@ -19,7 +19,7 @@ I like finding where a standard model of a chip or a network stops working, buil
 | [rtl-timing-xai](https://github.com/profibruder-dot/rtl-timing-xai) | Reproduction of a 2026 preprint on predicting timing slack, on synthetic data |
 | [drift_sense_submission_final](https://github.com/profibruder-dot/drift_sense_submission_final) | Classical image matching for a semiconductor hackathon problem |
 | [physical-design-interview-placement-book](https://github.com/profibruder-dot/physical-design-interview-placement-book) | Physical design study notes and practice questions (written with AI help) |
-| [ai-anc](https://github.com/profibruder-dot/ai-anc) | Python project |
+| [ai-anc](https://github.com/profibruder-dot/ai-anc) | Hybrid AI noise cancellation for defence communication (SIH26052), with an FPGA filter |
 
 ## Tools
 
