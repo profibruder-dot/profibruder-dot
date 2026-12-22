@@ -16,6 +16,7 @@ I like finding where a standard model of a chip or a network stops working, buil
 | Repo | What it is |
 |---|---|
 | [alu32-serial-chip-scl](https://github.com/profibruder-dot/alu32-serial-chip-scl) | 32-bit ALU with a serial interface, submitted to the SCL 0.8 µm shuttle |
+| [alu32-serial demo](https://profibruder-dot.github.io/alu32-serial/) | Animated page that follows bits through the ALU, from RTL line to gates to transistors (a simulation, not the fabricated chip) |
 | [rtl-timing-xai](https://github.com/profibruder-dot/rtl-timing-xai) | Reproduction of a 2026 preprint on predicting timing slack, on synthetic data |
 | [drift_sense_submission_final](https://github.com/profibruder-dot/drift_sense_submission_final) | Classical image matching for a semiconductor hackathon problem |
 | [physical-design-interview-placement-book](https://github.com/profibruder-dot/physical-design-interview-placement-book) | Physical design study notes and practice questions (written with AI help) |
