@@ -7,7 +7,7 @@ I like finding where a standard model of a chip or a network stops working, buil
 ## What I work on
 
 - *Statistical static timing analysis:* a Cornish-Fisher margin for non-Gaussian delay tails, checked against a saddlepoint estimate (within 0.5% at a 6-sigma-equivalent tail).
-- *Chips on open-source flows (OpenLane, SKY130):* a 32-bit serial ALU submitted to the SCL 0.8 µm shuttle, and a cryogenic switch fabric on an expander topology that is still being prepared for submission.
+- *Chips on open-source flows (OpenLane, SKY130):* two chips submitted to the SCL 0.8 µm shuttle (a 32-bit serial ALU, and a small sparse 7×7 INT8 matrix-vector chip built on the Fano plane, 21 multiplications instead of 49), and a cryogenic switch fabric on an expander topology that is still being prepared for submission.
 - *Sparse neural networks:* attention on Ramanujan expander graphs. On CIFAR-10 it reaches 76.6% with 5.5% of a dense CNN's parameters, but pruning at the same size reaches 92.6%, so it trails for now. I report that plainly.
 - *Interconnects and heat:* first-author IEEE DICCT 2026 paper, plus a 1D fin-equation model of heat flow in 2D-material growth.
 
